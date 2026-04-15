@@ -9,12 +9,18 @@ docker create --name <nombre contenedor> <nombre imagen>:<tag>
 Crear el contenedor  **srv-web** usando la imagen nginx version alpine
 # COMPLETAR
 
+![alt text](image-4.png)
+
 Si creas un contenedor en Docker sin asignarle un nombre específico utilizando la opción --name, Docker asignará automáticamente un nombre aleatorio al contenedor. Este nombre suele consistir en una combinación de palabras y números.  
 
 Crear el contenedor usando la imagen hello-world
 # COMPLETAR
 
+![alt text](image-9.png)
+
 ### Listar los contenedores ejecutándose o no
+
+![alt text](image-5.png)
 
 ```
 docker ps -a
@@ -26,7 +32,10 @@ docker ps -a
 docker start <nombre contenedor o identificador>
 ```
 Iniciar el contenedor srv-web 
+
 # COMPLETAR
+
+![alt text](image-6.png)
 
 ### Listar los contenedores ejecutándose
 ```
@@ -50,8 +59,12 @@ docker run --name <nombre contenedor> <nombre imagen>:<tag>
 Crear y ejecutar inmediatamente el contenedor **srv-web2** usando la imagen nginx:alpine
 # COMPLETAR
 
+![alt text](image-7.png)
+
 **¿Qué sucede luego de la ejecución del comando?**
 # COMPLETAR  
+
+Aparentemente no pasa nada, pero el contenedor se ejecuta en primer plano y captura la entrada estándar (stdin) del terminal.
 
 Cuando ejecutas un contenedor en primer plano sin la opción -d (modo detach), el contenedor captura la entrada estándar (stdin) del terminal, lo que significa que el terminal queda "atrapado" y no puedes introducir más comandos hasta que detengas el contenedor.
 
@@ -65,6 +78,8 @@ docker run -d --name <nombre contenedor> <nombre imagen>:tag
 Crear y ejecutar inmediatamente el contenedor **srv-web3** en modo detach usando la imagen nginx:alpine
 # COMPLETAR
 
+![alt text](image-8.png)
+
 ### Para eliminar un contenedor
 
 ```
@@ -73,8 +88,12 @@ docker rm <nombre contenedor>
 Eliminar el contenedor que se creó a partir de la imagen hello-world 
 # COMPLETAR
 
+![alt text](image-10.png)
+
 Verificar que el contenedor que se eliminó
 # COMPLETAR
+
+![alt text](image-11.png)
 
 ### Para eliminar un contenedor que esté ejecutándose
 
@@ -84,10 +103,16 @@ docker rm -f <nombre contenedor>
 Eliminar el contenedor **srv-web3** 
 # COMPLETAR
 
+![alt text](image-12.png)
+
 Verificar que el contenedor que se eliminó
 # COMPLETAR
+
+![alt text](image-13.png)
 
 ### Para inspecionar un contenedor 
 
 Inspeccionar el contenedor **srv-web** 
 # COMPLETAR
+
+![alt text](image-14.png)
