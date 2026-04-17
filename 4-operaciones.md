@@ -6,9 +6,16 @@ docker exec <nombre contenedor> <comando> <argumentos opcionales>
 ```
 # COMPLETAR
 ### ¿Para qué se usa el comando ls?
+Sirve para listar los archivos y directorios en un sistema de archivos.
+
 ### ¿Para qué sirve el argumento -l junto al comando ls?
+Sirve para mostrar los archivos y directorios en un formato detallado.
+
 ### Usar el contenedor de jenkins creado previamente y ejecutar el comando ls con el argumento -l
 # COMPLETAR
+
+![alt text](image-20.png)
+
 # COLOCAR UNA CAPTURA DE PANTALLA
 
 ### Para ejecutar un shell interactivo en un contenedor de Docker especificado.
@@ -70,6 +77,7 @@ docker exec -it <nombre contenedor> <programa o comando>
 
 # COMPLETAR
 
+![alt text](image-21.png)
 ### Colocar una captura de pantalla de la ventana que aparece después de colocar la contraseña.
 
 **Para este punto no es necesario continuar con la instalación de Jenkins**
